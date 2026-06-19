@@ -1,0 +1,58 @@
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 10px;
+  padding: 0 40px;
+  border-radius: 20px;;
+  background-color: rgb(47, 57, 129);
+  color: white;
+}
+
+.cartBox{
+  position:relative;
+}
+
+.cartImg{
+  width: 30px;
+  height: 30px;
+}
+
+.cartCount{
+  background-color: red;
+  padding: 5px;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position:absolute;
+  top: 4px; 
+  right: -15px;
+}
+
+.productsList{
+  display: flex;
+  padding: 0 20px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.productCard{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  background-color:silver;
+  padding: 20px 100px;
+  border-radius: 30px;
+  border: 3px solid black;
+}
+
+.changeColor{
+  background-color:wheat;
+  border: 3px solid rebeccapurple;
+}
